@@ -1,2 +1,2 @@
-# To-Do-List-
-HTML, CSS, JS project 9
+# To-Do-List 
+A dynamic and responsive To-do list application using HTML, CSS, and JS 
